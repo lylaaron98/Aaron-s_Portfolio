@@ -2,6 +2,23 @@ import type { Project } from '../types/project'
 
 export const projects: Project[] = [
   {
+    title: 'PulseFi',
+    summary: 'Private cockpit for stocks, options and crypto that tests trading rules and says how far luck could explain a result.',
+    highlights: [
+      'Backtests charge fees and the bid-ask gap, and catch rules that read ahead',
+      'Candle charts, price alerts, financial news and one total across currencies',
+      'Read-only by design: it never places an order or moves money',
+    ],
+    description:
+      'A personal research platform for US shares, options, crypto and DeFi, in progress and grown from an earlier DeFi portfolio dashboard. The Next.js and TypeScript app brings candle charts, price monitors, a financial news feed and a multi-currency portfolio into one place, with role-based sign-in and optional two-step codes. A separate Python engine downloads and checks past prices, then runs trading rules through a NautilusTrader simulator: orders fill only in the minute after a decision, costs are always charged, the latest quarter of dates is held back for a final check, and every earlier try counts against how far a result can be trusted. Price sources sit behind adapters so one can be swapped without rewriting the rest. Some pages, such as Futures, Replay and Swap, still run on sample data and say so. Accounts are private, so the pictures here show the demo account with made-up figures.',
+    tech: ['Next.js', 'React', 'TypeScript', 'Python', 'PostgreSQL', 'NautilusTrader', 'Better Auth', 'Mantine UI', 'Lightweight Charts'],
+    github: '',
+    live: '',
+    featured: true,
+    category: 'personal',
+    hideLiveDemoCard: true,
+  },
+  {
     title: 'Property Website Builder & Agent CRM',
     summary: 'Branded websites and a lead CRM for Singapore property agents, with listings that update themselves.',
     highlights: [
@@ -64,22 +81,6 @@ export const projects: Project[] = [
     live: 'https://work-scheduling-poc.vercel.app',
     featured: true,
     category: 'client',
-  },
-  {
-    title: 'DeFi Portfolio Dashboard',
-    summary: 'Web3 portfolio tracker on a layered Next.js architecture. In progress.',
-    highlights: [
-      'Wallet connect via wagmi and RainbowKit',
-      'Balances, allocation and market snapshots',
-      'Clean service and repository layers on Prisma',
-    ],
-    description:
-      'A Web3 portfolio tracking platform built with Next.js and wagmi. Feature-first Next.js App Router architecture with repository, service, and use-case layers backed by Prisma, structured to absorb feature expansion without cross-cutting rewrites, with wallet connectivity through wagmi, RainbowKit, and WalletConnect on Tailwind CSS and Mantine UI.',
-    tech: ['Next.js', 'wagmi', 'RainbowKit', 'WalletConnect', 'Prisma', 'Tailwind CSS', 'Mantine UI'],
-    github: '',
-    live: '',
-    featured: false,
-    category: 'personal',
   },
   {
     title: 'AI Chatbot Assistant',

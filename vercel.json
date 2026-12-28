@@ -1,5 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/projects/defi-portfolio-dashboard", "destination": "/projects/pulsefi", "permanent": true }
+  ],
   "rewrites": [{ "source": "/((?!assets/|videos/).*)", "destination": "/index.html" }],
   "headers": [
     {

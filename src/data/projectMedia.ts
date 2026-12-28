@@ -3,7 +3,7 @@
  *
  * Extracted from DemoPage.tsx, which was 569 lines of which ~340 were this.
  * Demo videos are re-encoded 720p recordings in public/videos, served by the
- * site itself (about 11 MB in total).
+ * site itself (about 20 MB in total).
  */
 import type { ChromaItem } from '../components/ui/ChromaGrid/ChromaGrid'
 import type { Project } from '../types/project'
@@ -39,9 +39,9 @@ export const projectThemes: Record<string, ProjectTheme> = {
     borderColor: '#60a5fa',
     gradient: 'linear-gradient(155deg, #1e3a8a, #020617 72%)',
   },
-  'DeFi Portfolio Dashboard': {
-    borderColor: '#4ade80',
-    gradient: 'linear-gradient(155deg, #14532d, #020617 72%)',
+  PulseFi: {
+    borderColor: '#dcc0a8',
+    gradient: 'linear-gradient(155deg, #54402f, #0b0a0a 72%)',
   },
   'AI Chatbot Assistant': {
     borderColor: '#34d399',
@@ -105,11 +105,37 @@ const aiDrawingGallery: ProjectMedia[] = [
   },
 ]
 
-const defiGallery: ProjectMedia[] = [
+const pulsefiGallery: ProjectMedia[] = [
   {
-    src: '/assets/defi_dashboard/wallet-desk.webp',
-    title: 'Wallet Desk',
-    subtitle: 'Balances, allocation, a quick exchange panel, and live market snapshots for ETH, BTC, and USDC.',
+    src: '/videos/pulsefi-demo.mp4',
+    title: 'Guided Tour',
+    subtitle: 'Three-minute captioned walkthrough of the main pages, in the demo account with made-up figures. No sound.',
+    isVideo: true,
+  },
+  {
+    src: '/assets/pulsefi/overview.webp',
+    title: 'Overview',
+    subtitle: 'The day at a glance: total, what moved it, and market hours. Demo account, made-up figures.',
+  },
+  {
+    src: '/assets/pulsefi/markets.webp',
+    title: 'Markets',
+    subtitle: 'Zoomable candle charts with indicators, textbook strategies and drawing tools, on sample prices.',
+  },
+  {
+    src: '/assets/pulsefi/trust.webp',
+    title: 'How Far to Trust a Test',
+    subtitle: 'Compares a backtest with what luck alone could have made, counting every earlier try. Sample results.',
+  },
+  {
+    src: '/assets/pulsefi/signals.webp',
+    title: 'Signals',
+    subtitle: 'Monitors for a price, a move or a level, with the alerts they raised. Sample alerts.',
+  },
+  {
+    src: '/assets/pulsefi/portfolio.webp',
+    title: 'Portfolio',
+    subtitle: 'Holdings in several currencies as one total, naming anything it could not price. Made-up holdings.',
   },
 ]
 
@@ -321,7 +347,7 @@ export const mediaByProjectTitle: Record<string, ProjectMedia[]> = {
   'Property Website Builder & Agent CRM': propertyBuilderGallery,
   'Salon Group Websites': salonGallery,
   'AI Architectural Drawing Platform': aiDrawingGallery,
-  'DeFi Portfolio Dashboard': defiGallery,
+  PulseFi: pulsefiGallery,
   'Lifestyle App': lifestyleGallery,
   'Workforce Scheduling Platform': workforceSchedulingGallery,
   'AI Chatbot Assistant': aiGallery,

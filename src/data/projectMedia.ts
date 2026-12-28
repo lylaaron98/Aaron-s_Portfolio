@@ -3,7 +3,7 @@
  *
  * Extracted from DemoPage.tsx, which was 569 lines of which ~340 were this.
  * Demo videos are re-encoded 720p recordings in public/videos, served by the
- * site itself (about 11 MB in total).
+ * site itself (about 20 MB in total).
  */
 import type { ChromaItem } from '../components/ui/ChromaGrid/ChromaGrid'
 import type { Project } from '../types/project'
@@ -106,6 +106,12 @@ const aiDrawingGallery: ProjectMedia[] = [
 ]
 
 const pulsefiGallery: ProjectMedia[] = [
+  {
+    src: '/videos/pulsefi-demo.mp4',
+    title: 'Guided Tour',
+    subtitle: 'Three-minute captioned walkthrough of the main pages, in the demo account with made-up figures. No sound.',
+    isVideo: true,
+  },
   {
     src: '/assets/pulsefi/overview.webp',
     title: 'Overview',

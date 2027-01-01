@@ -127,8 +127,8 @@ export default function Hero({ introPending = false, paused = false }: { introPe
         </p>
 
         <p className={`${styles.lede} ${styles.reveal}`} style={delay(210)}>
-          Full stack engineer at a <strong>government agency</strong>, replacing legacy systems with
-          production software in React, TypeScript, Python and AWS. Previously at a{' '}
+          Full stack engineer at a <strong>government agency</strong>, replacing legacy systems
+          with React, TypeScript, Python and AWS. Previously at a{' '}
           <strong>corporate bank</strong>.
         </p>
 

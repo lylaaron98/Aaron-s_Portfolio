@@ -5,6 +5,7 @@ import {
   SiSocketdotio, SiSupabase, SiPrisma, SiMysql, SiMongodb, SiOpencv, SiAnthropic, SiOpenai,
   SiFirebase, SiPostgresql, SiGitlab, SiFastify, SiZod, SiModelcontextprotocol, SiVercel, SiDocker, SiGithubactions, SiVitest, SiCypress,
   SiSonarqubeserver, SiGit, SiFigma, SiUnity, SiCplusplus, SiOpenjdk, SiDotnet, SiExpo,
+  SiKubernetes, SiTestinglibrary, SiPostman,
 } from 'react-icons/si'
 import styles from './Skills.module.css'
 import { useGsapStaggerReveal } from '../../../hooks/useGsapReveal'
@@ -39,7 +40,7 @@ const skillIcons: Record<string, Icon> = {
   MySQL: SiMysql,
   MongoDB: SiMongodb,
   OpenCV: SiOpencv,
-  'Claude Vision': SiAnthropic,
+  Claude: SiAnthropic,
   'OpenAI APIs': SiOpenai,
   MCP: SiModelcontextprotocol,
   PostgreSQL: SiPostgresql,
@@ -50,8 +51,11 @@ const skillIcons: Record<string, Icon> = {
   Firebase: SiFirebase,
   Vercel: SiVercel,
   Docker: SiDocker,
+  Kubernetes: SiKubernetes,
   'CI/CD': SiGithubactions,
   Vitest: SiVitest,
+  'Testing Library': SiTestinglibrary,
+  Postman: SiPostman,
   Cypress: SiCypress,
   SonarQube: SiSonarqubeserver,
   Git: SiGit,

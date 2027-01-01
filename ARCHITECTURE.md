@@ -1,6 +1,6 @@
 # Architecture
 
-Last updated November 2026.
+Last updated January 2027.
 
 ## Overview
 

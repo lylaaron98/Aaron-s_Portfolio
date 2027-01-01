@@ -7,7 +7,7 @@ import styles from "./Experience.module.css";
 
 const SECTOR: Record<string, string> = {
   "Government Agency, Singapore": "Public sector",
-  "Freelance (project-based), Remote": "Applied AI",
+  "Japanese Enterprise Client (project-based), Remote": "Applied AI",
   "Corporate Bank, Singapore": "Banking",
   "Capgemini, Singapore": "Consulting",
   "Univers (Envision Group), Singapore": "Sustainability",

@@ -17,22 +17,22 @@ export const skillCategories: SkillCategory[] = [
   {
     title: 'Data',
     icon: '🗄️',
-    skills: ['PostgreSQL', 'DynamoDB', 'SQL Server', 'Oracle', 'MySQL', 'MongoDB'],
+    skills: ['SQL', 'PostgreSQL', 'DynamoDB', 'SQL Server', 'Oracle', 'MySQL', 'MongoDB'],
   },
   {
     title: 'Applied AI',
     icon: '🧠',
-    skills: ['AWS Bedrock', 'RAG', 'Agents & function calling', 'MCP', 'OpenCV', 'Tesseract OCR', 'Claude Vision', 'OpenAI APIs'],
+    skills: ['AWS Bedrock', 'RAG', 'Agents & function calling', 'MCP', 'OpenCV', 'Tesseract OCR', 'Claude', 'OpenAI APIs', 'Prompt engineering'],
   },
   {
     title: 'Cloud & Delivery',
     icon: '☁️',
-    skills: ['AWS', 'AWS CDK', 'Docker', 'GitLab CI', 'GitHub Actions', 'Azure DevOps', 'CloudWatch', 'Vercel', 'Firebase'],
+    skills: ['AWS', 'AWS CDK', 'Docker', 'Kubernetes', 'GitLab CI', 'GitHub Actions', 'Azure DevOps', 'CloudWatch', 'Vercel', 'Firebase'],
   },
   {
     title: 'Quality & Tools',
     icon: '🧪',
-    skills: ['Vitest', 'Playwright', 'Cypress', 'SonarQube', 'Git', 'Figma', 'Unity'],
+    skills: ['Vitest', 'Testing Library', 'Playwright', 'Cypress', 'Postman', 'SonarQube', 'Git', 'Figma', 'Unity'],
   },
   {
     title: 'Also shipped with',

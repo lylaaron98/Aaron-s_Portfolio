@@ -8,7 +8,7 @@ import { usePrefersReducedMotion } from '../../../hooks/useMediaQuery'
 import { ScrollTrigger, useMotionBudget, useScene } from '../../../orbit/motion'
 import { completeTask } from '../../../orbit/loadProgress'
 
-const ROLES = ['Full Stack Developer', 'AI Engineer', 'Frontend Engineer'] as const
+const ROLES = ['Full Stack Engineer', 'AI Engineer', 'Frontend Engineer'] as const
 
 const STATS: ReadonlyArray<{ value: string; label: string }> = [
   { value: '2+', label: 'Years shipping' },
@@ -127,8 +127,8 @@ export default function Hero({ introPending = false, paused = false }: { introPe
         </p>
 
         <p className={`${styles.lede} ${styles.reveal}`} style={delay(210)}>
-          Full stack engineer at a <strong>government agency</strong>, building citizen-facing
-          products with React, TypeScript, Python and AWS. Previously at a{' '}
+          Full stack engineer at a <strong>government agency</strong>, replacing legacy systems
+          with React, TypeScript, Python and AWS. Previously at a{' '}
           <strong>corporate bank</strong>.
         </p>
 

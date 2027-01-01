@@ -10,9 +10,26 @@ export const projects: Project[] = [
       'Read-only by design: it never places an order or moves money',
     ],
     description:
-      'A personal research platform for US shares, options, crypto and DeFi, in progress and grown from an earlier DeFi portfolio dashboard. The Next.js and TypeScript app brings candle charts, price monitors, a financial news feed and a multi-currency portfolio into one place, with role-based sign-in and optional two-step codes. A separate Python engine downloads and checks past prices, then runs trading rules through a NautilusTrader simulator: orders fill only in the minute after a decision, costs are always charged, the latest quarter of dates is held back for a final check, and every earlier try counts against how far a result can be trusted. Price sources sit behind adapters so one can be swapped without rewriting the rest. Some pages, such as Futures, Replay and Swap, still run on sample data and say so. Accounts are private, so the video and pictures here show the demo account with made-up figures.',
+      'A personal research platform for US shares, options, crypto and DeFi, in progress and grown from an earlier DeFi portfolio dashboard. The Next.js and TypeScript app brings candle charts, price monitors, a financial news feed and a multi-currency portfolio into one place, with role-based sign-in and optional two-step codes. A separate Python engine downloads and checks past prices, then runs trading rules through a NautilusTrader simulator: orders fill only in the minute after a decision, costs are always charged, the latest quarter of dates is held back for a final check, and every earlier try counts against how far a result can be trusted. More than 1,500 automated tests cover the two. Price sources sit behind adapters so one can be swapped without rewriting the rest. Some pages, such as Futures, Replay and Swap, still run on sample data and say so. Accounts are private, so the video and pictures here show the demo account with made-up figures.',
     tech: ['Next.js', 'React', 'TypeScript', 'Python', 'PostgreSQL', 'NautilusTrader', 'Better Auth', 'Mantine UI', 'Lightweight Charts'],
     github: '',
+    live: '',
+    featured: true,
+    category: 'personal',
+    hideLiveDemoCard: true,
+  },
+  {
+    title: 'Mini Rewards Integration',
+    summary: 'Points and rewards service whose balances stay correct under retries and heavy use.',
+    highlights: [
+      'Repeated partner events are credited once, and failed redemptions refund themselves',
+      'Simultaneous redemptions cannot overspend, tested with 20 at once',
+      'Append-only ledger, with a script that flags any balance that disagrees',
+    ],
+    description:
+      'A rewards service that treats points as money. Partners send user activity through HMAC-signed webhooks, users earn points for it, and redeem them for rewards in a React app. Every change is a new row in an append-only ledger, so any balance can be checked against its history, and a reconciliation script flags mismatches. Each write assumes it may run twice: a repeated partner event is credited once, simultaneous redemptions cannot overspend a balance or oversell a reward, and a redemption that fails afterwards is refunded automatically. 167 automated tests cover the service and the interface.',
+    tech: ['TypeScript', 'Fastify', 'Prisma', 'PostgreSQL', 'React', 'TanStack Query', 'Vitest'],
+    github: 'https://github.com/lylaaron98/Mini_rewards_integration',
     live: '',
     featured: true,
     category: 'personal',

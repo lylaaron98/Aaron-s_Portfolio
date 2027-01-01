@@ -27,6 +27,10 @@ export const projectThemes: Record<string, ProjectTheme> = {
     borderColor: '#eab308',
     gradient: 'linear-gradient(155deg, #854d0e, #020617 72%)',
   },
+  'Mini Rewards Integration': {
+    borderColor: '#4ade80',
+    gradient: 'linear-gradient(155deg, #14532d, #020617 72%)',
+  },
   'Salon Group Websites': {
     borderColor: '#c2849a',
     gradient: 'linear-gradient(155deg, #5b2333, #020617 72%)',
@@ -102,6 +106,14 @@ const aiDrawingGallery: ProjectMedia[] = [
     title: 'Restoration Pipeline',
     subtitle:
       'Illustration of the four-stage pipeline that turns a faded scan into a clean vector plan. Client work, so no screenshots are public.',
+  },
+]
+
+const miniRewardsGallery: ProjectMedia[] = [
+  {
+    src: '/assets/mini_rewards/ledger-flow.webp',
+    title: 'One Ledger, Every Change',
+    subtitle: 'Illustration of how a partner event or a redemption reaches the ledger once, even when it is sent again.',
   },
 ]
 
@@ -345,6 +357,7 @@ export const fallbackTheme: ProjectTheme = {
 
 export const mediaByProjectTitle: Record<string, ProjectMedia[]> = {
   'Property Website Builder & Agent CRM': propertyBuilderGallery,
+  'Mini Rewards Integration': miniRewardsGallery,
   'Salon Group Websites': salonGallery,
   'AI Architectural Drawing Platform': aiDrawingGallery,
   PulseFi: pulsefiGallery,

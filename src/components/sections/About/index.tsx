@@ -17,16 +17,20 @@ export default function About() {
         <div className={styles.textBlock}>
           <p>
             Hey! I'm <span className={styles.highlight}>Aaron</span>, a full stack engineer in
-            Singapore with a BSc (Hons) in Computer Science from Goldsmiths, University of London.
+            Singapore with a BSc (Hons) in Computer Science from Goldsmiths, University of London, and
+            an AWS Academy Cloud Foundations certificate.
           </p>
           <p>
             I've shipped for a <span className={styles.highlight}>corporate bank</span>, government
-            agencies and Japanese enterprise clients. Today I build citizen-facing products for a{' '}
+            agencies and a Japanese enterprise client. Today I replace legacy systems at a{' '}
             <span className={styles.highlight}>government agency</span>, from{' '}
-            <span className={styles.highlight}>React</span> frontends to AI agents on{' '}
+            <span className={styles.highlight}>React</span> frontends to AI products on{' '}
             <span className={styles.highlight}>AWS Bedrock</span>.
           </p>
-          <p>I like owning a feature end to end, from API design to a fast, accessible UI.</p>
+          <p>
+            I own work from requirements to release, and I'm strongest where correctness matters:
+            transactions, concurrent updates and regulated workflows.
+          </p>
           <ul className={styles.techList}>
             <li>React &amp; Next.js</li>
             <li>TypeScript / JavaScript</li>
